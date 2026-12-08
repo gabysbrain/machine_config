@@ -4,7 +4,7 @@ agargs="$1"
 
 FILELINEREGEX="^([^:]*):([0-9]+):"
 
-selected=$(ag --color "${agargs}" | fzf --ansi)
+selected=$(rg --column --color=always "${agargs}" | fzf --ansi)
 if [[ "${selected}" =~ ${FILELINEREGEX} ]]; then
   filename="${BASH_REMATCH[1]}"
   lineno="${BASH_REMATCH[2]}"
