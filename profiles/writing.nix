@@ -17,6 +17,7 @@ in
     graphviz
 
     #zotero # reference manager
+    jabref # reference manager
   ];
 
   /*
