@@ -10,7 +10,7 @@ in
     bibtool
     pandoc
     #haskellPackages.pandoc-citeproc
-    haskellPackages.pandoc-crossref
+    #haskellPackages.pandoc-crossref
     pancritic
     #odpdown
     pdftk
