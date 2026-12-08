@@ -206,7 +206,7 @@
     zathura
     #kdePackages.breeze-icons # needed for okular
 
-    silver-searcher
+    silver-searcher-ng
     unzip
     unrar
     p7zip

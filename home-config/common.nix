@@ -89,7 +89,7 @@
     gopass-jsonapi
     gnupg
 
-    silver-searcher
+    silver-searcher-ng
 
     nix-template
   ];

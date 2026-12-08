@@ -5,7 +5,7 @@ pkgs.writeShellApplication {
   name = "agg";
 
   runtimeInputs = with pkgs; [
-    silver-searcher
+    silver-searcher-ng
     fzf
   ];
 
