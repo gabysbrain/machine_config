@@ -6,7 +6,7 @@ in
 {
   home.packages = with pkgs; [
     gnumake
-    texlive.combined.scheme-full
+    texliveSmall
     bibtool
     pandoc
     #haskellPackages.pandoc-citeproc
