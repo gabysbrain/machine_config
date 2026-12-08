@@ -16,7 +16,7 @@ in
     pdftk
     graphviz
 
-    zotero # reference manager
+    #zotero # reference manager
   ];
 
   /*
