@@ -9,6 +9,7 @@
 - nvim lsp duplicates errors in the info line (nice icon section and then after the blue V)
 - nvim diagnostic toggle was removed and need a custom function+state to fix
 - read network interface names automatically somehow
+- alternative to zotero
 
 # Won't do
 

@@ -39,16 +39,18 @@ in
     msmtp.enable = true; # sendmail support
     notmuch = {
       enable = true; # index email
-      new.tags = ["new"];
-      new.ignore = [ 
-        ".credentials.gmailieer.json"
-        ".gmailieer.json"
-        ".gmailieer.json.bak"
-        ".lock"
-        ".state.gmailieer.json"
-        ".state.gmailieer.json.bak"
-      ];
-      search.excludeTags = [ "trash" "spam" ];
+      settings = {
+        new.tags = ["new"];
+        new.ignore = [ 
+          ".credentials.gmailieer.json"
+          ".gmailieer.json"
+          ".gmailieer.json.bak"
+          ".lock"
+          ".state.gmailieer.json"
+          ".state.gmailieer.json.bak"
+        ];
+        search.exclude_tags = [ "trash" "spam" ];
+      };
     };
   };
   /*

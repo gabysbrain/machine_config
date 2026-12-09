@@ -71,10 +71,10 @@
   # List services that you want to enable
 
   # limit the systemd journal so it doesn't just fill up
-  services.journald.extraConfig = ''
-    SystemMaxUse=100M
-    MaxFileSec=7day
-  '';
+  services.journald.settings.Journal = {
+    SystemMaxUse = "100M";
+    MaxFileSec = "7day";
+  };
 
   # Enable the OpenSSH daemon.
   services.openssh.enable = true;

@@ -6,17 +6,18 @@ in
 {
   home.packages = with pkgs; [
     gnumake
-    texlive.combined.scheme-full
+    texliveSmall
     bibtool
     pandoc
     #haskellPackages.pandoc-citeproc
-    haskellPackages.pandoc-crossref
+    #haskellPackages.pandoc-crossref
     pancritic
     #odpdown
     pdftk
     graphviz
 
-    zotero # reference manager
+    #zotero # reference manager
+    jabref # reference manager
   ];
 
   /*

@@ -55,7 +55,7 @@
   };
   qt = {
     enable = true;
-    platformTheme.name = "gtk";
+    platformTheme.name = "gtk3";
   };
 
   services = {
@@ -206,7 +206,6 @@
     zathura
     #kdePackages.breeze-icons # needed for okular
 
-    silver-searcher
     unzip
     unrar
     p7zip
