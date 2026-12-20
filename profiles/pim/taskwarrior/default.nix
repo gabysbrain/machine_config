@@ -2,7 +2,7 @@
 
 let
   taskwarrior-pkg = pkgs.taskwarrior2;
-  bugwarrior-pkg = pkgs.python312Packages.bugwarrior;
+  bugwarrior-pkg = pkgs.python314Packages.bugwarrior;
 
   # Report definitions
   reports = {
